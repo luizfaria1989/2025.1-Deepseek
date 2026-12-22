@@ -1,7 +1,7 @@
 ## Introdução
 Aqui registramos nossa jornada na disciplina de Requisitos de Software — uma imersão prática nas metodologias e ferramentas que garantem que um produto atenda de fato às expectativas de quem o utiliza. Somos o Grupo 02, sob a orientação do Prof. André Barros de Sales (UnB – Gama), e aqui você acompanhará cada passo da nossa exploração do app Deepseek, onde aplicaremos técnicas e processos elucidados durante a disciplina.
 
-![Logo Deepseek](https://requisitos-de-software.github.io/2025.1-Deepseek/images/deepseek-logo.svg)  
+![Logo Deepseek](https://luizfaria1989.github.io/2025.1-Deepseek/images/deepseek-logo.svg)  
 Fonte: [Deepseek](https://github.com/your-org/deepseek)
 
 ## Sobre o Deepseek

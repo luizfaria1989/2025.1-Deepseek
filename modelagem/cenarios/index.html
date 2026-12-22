@@ -1,0 +1,5000 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site voltado para a documentação do Grupo 2 de Requisitos de Software">
+      
+      
+        <meta name="author" content="Ana Borges, Ana Joyce, Davi, Fabio, Gabriela, Luiz e Mateus">
+      
+      
+      
+        <link rel="prev" href="../../priorizacao/QFD/">
+      
+      
+        <link rel="next" href="../casos-de-uso/">
+      
+      
+      <link rel="icon" href="../../images/deepseek.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.11">
+    
+    
+      
+        <title>Cenários - Deepseek - Grupo 2</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.4af4bdda.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/custom.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="#4D6BFE" data-md-color-accent="#4D6BFE">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#introducao" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Deepseek - Grupo 2" class="md-header__button md-logo" aria-label="Deepseek - Grupo 2" data-md-component="logo">
+      
+  <img src="../../images/deepseek.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Deepseek - Grupo 2
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Cenários
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="#4D6BFE" data-md-color-accent="#4D6BFE"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="#4D6BFE" data-md-color-accent="#4D6BFE"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/luizfaria1989/2025.1-Deepseek" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    2025.1-Deepseek
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Deepseek - Grupo 2" class="md-nav__button md-logo" aria-label="Deepseek - Grupo 2" data-md-component="logo">
+      
+  <img src="../../images/deepseek.svg" alt="logo">
+
+    </a>
+    Deepseek - Grupo 2
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/luizfaria1989/2025.1-Deepseek" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    2025.1-Deepseek
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visão Geral
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Gravações
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Gravações
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/entregas/grav-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Entregas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/grav-reunioes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Reuniões
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-10-04-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 10/04/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-15-04-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 15/04/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-17-04-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 17/04/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-24-04-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 24/04/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-29-04-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 29/04/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-01-05-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 01/05/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-06-05-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 06/05/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-08-05-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 08/05/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-13-05-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 13/05/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-15-05-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 15/05/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-12-06-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 12/06/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-17-06-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 17/06/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-24-06-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 24/06/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gravacoes/reunioes/ata-dia-26-06-2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ata de reunião 26/06/2025
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Planejamento
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Planejamento
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Políticas do Repositório
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            Políticas do Repositório
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/politicas_repositorio/politica_branches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/politicas_repositorio/politica_commits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Commits
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/cronograma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cronograma
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/cronograma-executado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cronograma Executado
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ferramentas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/heatmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Heatmap
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/lista-de-apps-avaliados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Aplicativo
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/termo-de-uso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Termo de Uso
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Pré-Rastreabilidade
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Pré-Rastreabilidade
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pre-rastreabilidade/rich-picture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rich-Picture
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Técnicas de Elicitação
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Técnicas de Elicitação
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/requisitos-gerais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Requisitos Elicitados
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/analise-de-documentos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Análise de Documentos
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/questionario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pesquisa/Questionário
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/observacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Observação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/analise-de-interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Análise de Interface
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elicitacao/perfil-de-usuario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Perfil de Usuário
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Técnicas de Priorização
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Técnicas de Priorização
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../priorizacao/MoSCow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    MoSCoW
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../priorizacao/three-level-scale/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Three Level Scale
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../priorizacao/In-or-Out/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    In-or-Out
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../priorizacao/QFD/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quality Function Deployment
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Modelagem
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Modelagem
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Cenários
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cenários
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introducao" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introdução
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metodologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metodologia
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tabela-de-contribuicoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tabela de Contribuições
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#validacao-com-usuario" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validação com Usuário
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Validação com Usuário">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#participantes-da-validacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participantes da validação
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cenarios-modelados" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cenários Modelados:
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn01-confirmacao-de-exclusao-de-todos-os-chats-no-deepseek" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN01 - Confirmação de exclusão de todos os chats no DeepSeek
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn02-utilizacao-do-deepseek-com-plataformas-externas-integradas" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN02 - Utilização do DeepSeek com plataformas externas integradas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn03-pesquisa-utilizando-integracao-por-voz-no-deepseek" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN03 - Pesquisa utilizando integração por voz no DeepSeek
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn04-personalizacao-da-experiencia-via-selecao-de-modelos-de-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN04 - Personalização da experiência via seleção de modelos de IA
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn05-acessar-configuracoes-para-alterar-o-tema-do-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN05 - Acessar configurações para alterar o tema do Sistema
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn06-upload-de-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN06 - Upload de Documento
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn07-consulta-atualizada-via-search-na-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN07 - Consulta Atualizada via Search na Web
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn08-iteracao-de-resposta-com-opcoes-disponiveis-para-resposta-like-dislike-regenerate-copy" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN08 - Iteração de Resposta com Opções Disponíveis Para Resposta (like, dislike, regenerate, copy)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn09-utilizacao-da-ferramenta-pensamento-profundo-para-resolver-um-problema-dificil-de-matematica" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN09 - Utilização da Ferramenta Pensamento Profundo para Resolver um Problema Difícil de Matemática
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn10-opcao-de-interromper-resposta-em-andamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN10 - Opção de Interromper Resposta em Andamento
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn11-visualizacao-em-tempo-real-do-status-do-servidor" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN11 - Visualização em Tempo Real do Status do Servidor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn12-utilizacao-do-tutorial-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN12 - Utilização do tutorial prático
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn13-limpeza-do-historico-de-conversas" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN13 - Limpeza do histórico de conversas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn14-resumo-de-videos-do-youtube" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN14 - Resumo de Vídeos do YouTube
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referencia-bibliografica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Referência Bibliográfica
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#historico-de-versoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Histórico de versões
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../casos-de-uso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Casos de Uso
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lexicos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Léxicos
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../especificacao-suplementar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Especificação Suplementar
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../backlog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Backlog
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nfr-framework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    NFR Framework
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../historias-de-usuario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Histórias de Usuário
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Rastreabilidade
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            Rastreabilidade
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rastreabilidade/matriz-geral/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Matriz Geral
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rastreabilidade/pos-rastreabilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pós-Rastreabilidade
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rastreabilidade/forward-from/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Forward-From
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rastreabilidade/backward-from/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Backward-From
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Verificação
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            Verificação
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/primeira-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Primeira Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/segunda-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Segunda Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/terceira-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Terceira Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/quarta-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quarta Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/quinta-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Sexta Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/sexta-entrega/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quinta Entrega
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../verificacao/acompanhamento-validacao-geral/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Acompanhamento Verificação/Validação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Inspeção
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            Inspeção
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_1" id="__nav_11_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Segunda Entrega
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_1">
+            <span class="md-nav__icon md-icon"></span>
+            Segunda Entrega
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega2/inspecao-grupo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 2
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega2/inspecao-grupo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 3
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Terceira Entrega
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_2">
+            <span class="md-nav__icon md-icon"></span>
+            Terceira Entrega
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega3/inspecao-grupo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 2
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega3/inspecao-grupo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 3
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/monitores/analise/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Monitores
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_4" id="__nav_11_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Quarta Entrega
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_4">
+            <span class="md-nav__icon md-icon"></span>
+            Quarta Entrega
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega4/inspecao-grupo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 2
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega4/inspecao-grupo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 3
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_5" id="__nav_11_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Sexta Entrega
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_5">
+            <span class="md-nav__icon md-icon"></span>
+            Sexta Entrega
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega5/inspecao-grupo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 2
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega5/inspecao-grupo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 3
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_6" id="__nav_11_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Quinta Entrega
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_6">
+            <span class="md-nav__icon md-icon"></span>
+            Quinta Entrega
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega6/inspecao-grupo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 2
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../inspecao/entrega6/inpecao-grupo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Grupo 3
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Validação
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            Validação
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../validacao/prototipacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Prototipação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../validacao/validacao-informal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Validação Informal
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_13" id="__nav_13_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Entrega Final
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            Entrega Final
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/app-selecionado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Aplicativo Selecionado
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/artefatos-criados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Artefatos Criados
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/ferramentas-utilizadas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ferramentas Utilizadas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/resultados-alcancados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Resultados Alcançados
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/tabela-apresentacoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tabela de Apresentações
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/tecnicas-utilizadas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Técnicas Utilizadas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/planejamento-recursos-entregas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Planejamento dos Recursos e das Entregas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/verificacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Verificação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/validacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Validação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entrega-final/consideracoes-finais/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Considerações Finais
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Projeto Obsoleto
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
+            Projeto Obsoleto
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Início
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_2" id="__nav_14_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Gravações
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_2">
+            <span class="md-nav__icon md-icon"></span>
+            Gravações
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/gravacoes/entregas/entregas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Entregas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_2_2" id="__nav_14_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Reuniões
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            Reuniões
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/gravacoes/reunioes/reunioes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visão Geral
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_3" id="__nav_14_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Planejamento
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_3">
+            <span class="md-nav__icon md-icon"></span>
+            Planejamento
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_3_1" id="__nav_14_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Políticas do Repositório
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_14_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            Políticas do Repositório
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/politicas_repositorio/politica_branches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Branches
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/politicas_repositorio/politica_commits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Commits
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/cronograma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cronograma
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ferramentas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/heatmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Heatmap
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/lista-de-apps-avaliados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lista de Apps Avaliados
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/lista-de-verificacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lista de Verificação
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/rich-picture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rich Picture
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/planejamento/termo-de-uso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Termo de Uso
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_14_4" id="__nav_14_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Técnicas de Elicitação
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_14_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14_4">
+            <span class="md-nav__icon md-icon"></span>
+            Técnicas de Elicitação
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../doc-guardioes-da-saude/tecnicas-de-elicitacao/questionario/ElicitacaoQuestionario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pesquisa/Questionário
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introducao" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introdução
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metodologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metodologia
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tabela-de-contribuicoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tabela de Contribuições
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#validacao-com-usuario" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validação com Usuário
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Validação com Usuário">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#participantes-da-validacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      Participantes da validação
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cenarios-modelados" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cenários Modelados:
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn01-confirmacao-de-exclusao-de-todos-os-chats-no-deepseek" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN01 - Confirmação de exclusão de todos os chats no DeepSeek
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn02-utilizacao-do-deepseek-com-plataformas-externas-integradas" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN02 - Utilização do DeepSeek com plataformas externas integradas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn03-pesquisa-utilizando-integracao-por-voz-no-deepseek" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN03 - Pesquisa utilizando integração por voz no DeepSeek
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn04-personalizacao-da-experiencia-via-selecao-de-modelos-de-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN04 - Personalização da experiência via seleção de modelos de IA
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn05-acessar-configuracoes-para-alterar-o-tema-do-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN05 - Acessar configurações para alterar o tema do Sistema
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn06-upload-de-documento" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN06 - Upload de Documento
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn07-consulta-atualizada-via-search-na-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN07 - Consulta Atualizada via Search na Web
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn08-iteracao-de-resposta-com-opcoes-disponiveis-para-resposta-like-dislike-regenerate-copy" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN08 - Iteração de Resposta com Opções Disponíveis Para Resposta (like, dislike, regenerate, copy)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn09-utilizacao-da-ferramenta-pensamento-profundo-para-resolver-um-problema-dificil-de-matematica" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN09 - Utilização da Ferramenta Pensamento Profundo para Resolver um Problema Difícil de Matemática
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn10-opcao-de-interromper-resposta-em-andamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN10 - Opção de Interromper Resposta em Andamento
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn11-visualizacao-em-tempo-real-do-status-do-servidor" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN11 - Visualização em Tempo Real do Status do Servidor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn12-utilizacao-do-tutorial-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN12 - Utilização do tutorial prático
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn13-limpeza-do-historico-de-conversas" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN13 - Limpeza do histórico de conversas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cn14-resumo-de-videos-do-youtube" class="md-nav__link">
+    <span class="md-ellipsis">
+      #CN14 - Resumo de Vídeos do YouTube
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referencia-bibliografica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Referência Bibliográfica
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#historico-de-versoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Histórico de versões
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>Cenários</h1>
+
+<h2 id="introducao">Introdução</h2>
+<p>No contexto atual de crescente uso de ferramentas baseadas em inteligência artificial, como o DeepSeek, torna-se essencial compreender de forma aprofundada as interações entre usuários e sistemas computacionais. O sucesso na adoção e na efetividade dessas ferramentas depende diretamente de seu alinhamento com as necessidades, objetivos e contextos dos usuários finais. Para garantir esse alinhamento, a disciplina de Requisitos de Softaware propõe abordagens sistemáticas que permitem entender, representar e incorporar essas necessidades ao longo do processo de modelagem. Uma das estratégias fundamentais nesse processo é a utilização de cenários, que descrevem narrativas realistas de uso e permitem a análise e refinamento dos requisitos de forma contextualizada e centrada nos usuários. Este projeto tem como objetivo aplicar essa abordagem ao desenvolvimento da modelagem de requisitos de software para o DeepSeek, utilizando a técnica de cenários como instrumento central para a validação e modelagem de requisitos funcionais e não funcionais.</p>
+<p>Em IHC, um cenário consiste em uma “história sobre pessoas realizando uma atividade” que descreve, de forma concreta e rica em detalhes contextuais, como usuários reais ou potenciais interagem com um sistema. Conforme definido:</p>
+<blockquote>
+<p>“Um cenário é basicamente uma história sobre pessoas realizando uma atividade (Rosson e Carroll, 2002). É uma narrativa, textual ou pictórica, concreta, rica em detalhes contextuais, de uma situação de uso da aplicação, envolvendo usuários, processos e dados reais ou potenciais.”<a id="anchor_1" href="#REF1">[1]</a>;</p>
+</blockquote>
+<p>Os cenários servem a múltiplos propósitos no processo de design:</p>
+<blockquote>
+<p>“podem ser utilizados em diversas etapas do processo, com diferentes objetivos: para descrever uma história num domínio de atividade, visando capturar requisitos e auxiliar no entendimento da atividade, levantar questões sobre a introdução de tecnologia, explorar diferentes soluções de design e avaliar se um produto satisfaz a necessidade dos seus usuários (Rosson e Carroll, 2002). Além de poderosos, os cenários requerem menos custo e tempo quando comparados com modelos e protótipos complexos, o que os torna uma ferramenta importante em todo o processo de design de IHC.” <a id="anchor_2" href="#REF2">[2]</a>;</p>
+</blockquote>
+<p>Segundo Rosson &amp; Carroll (2002) e Cooper (1999), cada cenário deve explicitar os seguintes elementos característicos:</p>
+<ul>
+<li><strong>Ambiente ou contexto</strong>: detalhes da situação que motivam ou explicam os objetivos, ações e reações dos atores <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Atores</strong>: pessoas interagindo com o computador ou outros elementos do ambiente; características pessoais relevantes <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Objetivos</strong>: efeitos na situação que motivam as ações realizadas pelos atores <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Planejamento</strong>: atividade mental dirigida para transformar um objetivo em um comportamento ou conjunto de ações <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Ações</strong>: comportamento observável <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Eventos</strong>: ações externas ou reações produzidas pelo computador ou outras características do ambiente; algumas delas podem ser ocultas ao ator mas importantes para o cenário <a id="anchor_3" href="#REF3">[3]</a>;</li>
+<li><strong>Avaliação</strong>: atividade mental dirigida para interpretar a situação. <a id="anchor_3" href="#REF3">[3]</a>;</li>
+</ul>
+<p>Essa estrutura garante que o cenário seja suficientemente detalhado para orientar a definição de requisitos, guiar decisões de design e validar a usabilidade de soluções propostas, mantendo sempre o foco nas necessidades e no contexto real dos usuários.</p>
+<p>Assim, criamos a Tabela 1, para servir de template para a construção dos cenários desse documento.</p>
+<p><font><p style="text-align: center"><strong>Tabela 01</strong> - Tabela template para a construção dos cenários.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th style="text-align: center;"><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td style="text-align: center;">-</td>
+</tr>
+</tbody>
+</table>
+<p><font><p style="text-align: center"><strong>Autor</strong> - Luiz.</p></font></p>
+<h2 id="metodologia">Metodologia</h2>
+<p>A metodologia deste projeto baseia-se na abordagem de design baseado em cenários, conforme proposta por Rosson e Carroll (2002) e discutida por Barbosa et al. (2021). Inicialmente, foi elaborado o <a href="https://luizfaria1989.github.io/2025.1-Deepseek/elicitacao/perfil-de-usuario/">perfil do usuário</a> do DeepSeek, com base em dados coletados por meio de análise de interface e de documentação, observação e questionário. Esses perfis foram utilizados para compor cenários de uso que retratam situações reais ou plausíveis de interação com o sistema. Cada cenário foi construído com base nos seguintes elementos: contexto, atores, objetivos, ações, eventos e avaliação das ações. A partir desses cenários, foi possível modelar requisitos do sistema, compreendendo não apenas as funcionalidades desejadas, mas também as limitações e expectativas dos usuários. Essa abordagem qualitativa, centrada no ser humano, favorece um entendimento mais profundo da experiência do usuário e permite o direcionamento dos requisitos de forma iterativa e fundamentada.</p>
+<h2 id="tabela-de-contribuicoes">Tabela de Contribuições</h2>
+<p><font><p style="text-align: center"><strong>Tabela 02</strong> - Contribuições no documento de cenários.</p></font></p>
+<table>
+<thead>
+<tr>
+<th>Contribuinte</th>
+<th>Descrição</th>
+<th>Links</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ana Joyce</td>
+<td>Criação dos cenários #CN01</td>
+<td><a href="#cn01">#CN01</a></td>
+</tr>
+<tr>
+<td>Davi</td>
+<td>Criação dos cenários #CN02, #CN03</td>
+<td><a href="#cn02">#CN02</a> · <a href="#cn03">#CN03</a></td>
+</tr>
+<tr>
+<td>Fábio</td>
+<td>Criação dos cenários #CN04, #CN05</td>
+<td><a href="#cn04">#CN04</a> · <a href="#cn05">#CN05</a></td>
+</tr>
+<tr>
+<td>Gabriela</td>
+<td>Criação dos cenários #CN06, #CN07, #CN08</td>
+<td><a href="#cn06">#CN06</a> · <a href="#cn07">#CN07</a> · <a href="#cn08">#CN08</a></td>
+</tr>
+<tr>
+<td>Luiz</td>
+<td>Criação dos cenários #CN09, #CN10, #CN11</td>
+<td><a href="#cn09">#CN09</a> · <a href="#cn10">#CN10</a> · <a href="#cn11">#CN11</a></td>
+</tr>
+<tr>
+<td>Ana Clara</td>
+<td>Criação dos cenários #CN12, #CN13</td>
+<td><a href="#cn12">#CN12</a> · <a href="#cn13">#CN13</a></td>
+</tr>
+<tr>
+<td>Mateus</td>
+<td>Criação dos cenários #CN14</td>
+<td><a href="#cn14">#CN14</a></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn01"></a></p>
+<h2 id="validacao-com-usuario">Validação com Usuário</h2>
+<p>A validação com o usuário foi feita de forma presencial, no dia 25 de junho.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/M55sesi5wyw?si=V_0e9Xm6EUDgk1s2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h3 id="participantes-da-validacao">Participantes da validação</h3>
+<table>
+<thead>
+<tr>
+<th>Participante</th>
+<th>Papel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luiz</td>
+<td>Integrante do grupo, responsável por coordenar a validação com o usuário.</td>
+</tr>
+<tr>
+<td>Luisa Mel</td>
+<td>Estudante de engenharia aeroespacial de 20 anos de idade, responsável por validar os cenários desenvolvidos para o artefato.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><a href="../../gravacoes/termos-de-consentimento/termo-de-consentimento-luisa_assinado_250626_185541_assinado.pdf">Termo de consentimento para gravação</a></li>
+</ul>
+<h2 id="cenarios-modelados">Cenários Modelados:</h2>
+<h2 id="cn01-confirmacao-de-exclusao-de-todos-os-chats-no-deepseek">#CN01 - Confirmação de exclusão de todos os chats no DeepSeek</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/anajoyceamorim">Ana Joyce</a>   </p>
+<p><font><p style="text-align: center"><strong>Tabela 03</strong> - Cenário 01 - Confirmação de exclusão de todos os chats no DeepSeek.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Confirmação de exclusão de todos os chats do DeepSeek</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN01</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc01">#UC01</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Lívia, 22 anos, estudante de Design Digital, utiliza o DeepSeek diariamente para registrar ideias criativas, rascunhar campanhas visuais e fazer brainstorms com colegas de classe. Costuma testar diferentes abordagens com a IA e mantém diversos chats arquivados por tema e disciplina. Tem alta familiaridade com ferramentas digitais, mas é cuidadosa com perdas de conteúdo.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Lívia está em casa, usando seu tablet com teclado acoplado, organizando seus arquivos e chats do semestre antes de iniciar um novo projeto interdisciplinar. Deseja limpar o histórico de chats antigos, mas está preocupada em apagar algo importante acidentalmente.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Organizar o DeepSeek para iniciar um novo ciclo de projetos com uma área limpa.</li><li>Evitar a exclusão acidental de conteúdos importantes ao apagar múltiplos chats.</li><li>Garantir que o sistema ofereça uma confirmação clara e explícita antes de excluir tudo.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Lívia decide apagar todos os seus chats antigos para reorganizar sua área de trabalho no DeepSeek. Antes de realizar a ação, ela espera que o sistema solicite uma confirmação visual e textual para assegurar que entende o impacto dessa decisão.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Acessa o DeepSeek e abre o painel lateral de histórico de chats.</li><li>Seleciona a opção "Excluir todos os chats" no menu de configurações.</li><li>Uma janela modal aparece com a mensagem: "Tem certeza de que deseja excluir todos os chats? Esta ação é irreversível."</li><li>O sistema exige que ela digite "CONFIRMAR" no campo de texto para prosseguir com a exclusão.</li><li>Após digitar corretamente, ela clica em "Excluir definitivamente".</li><li>O DeepSeek remove todos os chats e exibe uma notificação discreta: “Todos os chats foram excluídos com sucesso.”</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>O sistema detecta a ação crítica e interrompe com uma janela de confirmação obrigatória.</li><li>A interface escurece, destacando a importância da decisão.</li><li>O campo de texto para confirmação é obrigatório e sensível à grafia correta ("CONFIRMAR" em caixa alta).</li><li>O botão de exclusão só é ativado após o preenchimento correto.</li><li>A exclusão é executada somente após dupla confirmação e feedback visual claro.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Lívia considera a funcionalidade bem projetada, já que impediu um possível erro ao exigir confirmação explícita.</li><li>Valoriza o cuidado da interface em reforçar a gravidade da ação com destaque visual e textual.</li><li>Sente-se mais segura em utilizar funções avançadas do DeepSeek por confiar na proteção contra perdas acidentais.</li><li>Recomenda a funcionalidade a colegas que também gostam de manter o ambiente de trabalho digital limpo e organizado.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn02"></a></p>
+<h2 id="cn02-utilizacao-do-deepseek-com-plataformas-externas-integradas">#CN02 - Utilização do DeepSeek com plataformas externas integradas</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/daviRolvr">Davi Emanuel</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 04</strong> - Cenário 02 - Utilização do DeepSeek com plataformas externas integradas.</p></font></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Item</strong></th>
+<th style="text-align: left;"><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Titulo</strong></td>
+<td style="text-align: left;">Utilização do DeepSeek com plataformas externas integradas</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Código</strong></td>
+<td style="text-align: left;">#CN02</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Caso de uso trabalhado</strong></td>
+<td style="text-align: left;"><a href="../casos-de-uso/#uc02">#UC02</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Atores</strong></td>
+<td style="text-align: left;">Gabriel, 24 anos, recém-formado em Engenharia da Computação, buscando oportunidades na área de Ciência de Dados. É usuário frequente de tecnologias baseadas em IA, com alto nível de familiaridade digital. Usa o DeepSeek diariamente para organizar ideias, revisar códigos, gerar conteúdos e montar portfólios.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambiente (Contexto)</strong></td>
+<td style="text-align: left;">Gabriel está em casa, utilizando seu notebook pessoal. Ele tem uma entrevista marcada com uma startup e deseja preparar uma apresentação rápida sobre um projeto pessoal de análise de dados que publicou no GitHub, ao mesmo tempo em que quer revisar suas experiências profissionais para destacar no LinkedIn, e organizar referências salvas no Google Drive.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Objetivos</strong></td>
+<td style="text-align: left;"><ul><li>Utilizar o DeepSeek para acessar informações de múltiplas plataformas sem alternar entre várias abas.</li><li>Revisar e sintetizar o conteúdo de um repositório do GitHub integrado.</li><li>Gerar um resumo das experiências e habilidades listadas no LinkedIn.</li><li>Reunir documentos salvos no Google Drive relacionados ao projeto.</li><li>Preparar um pitch organizado com base em todas essas fontes para compartilhar no Discord com colegas.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Planejamento</strong></td>
+<td style="text-align: left;">Gabriel conecta suas contas do GitHub, Google, LinkedIn e Discord ao DeepSeek. Ele acredita que, com essa integração, será possível cruzar dados automaticamente, gerar resumos mais ricos e se preparar melhor para entrevistas com base em todo o seu histórico digital.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ações</strong></td>
+<td style="text-align: left;"><ol><li>Acessa o DeepSeek e autoriza a integração com suas contas do GitHub, LinkedIn, Google e Discord.</li><li>Solicita à IA que analise um repositório específico do GitHub e resuma os principais algoritmos implementados.</li><li>Pede ao DeepSeek que acesse seu perfil do LinkedIn e gere um resumo com foco nas experiências mais relevantes para a vaga.</li><li>Importa automaticamente do Google Drive um PDF com anotações e dados sobre o projeto para análise complementar.</li><li>Gera, com o apoio da IA, uma apresentação em formato texto para compartilhar em um canal privado no Discord.</li><li>Revisa tudo em uma interface centralizada, sem precisar mudar de aba ou copiar/colar manualmente.</li></ol></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Eventos</strong></td>
+<td style="text-align: left;"><ul><li>O DeepSeek exibe a mensagem “Conectando às suas plataformas: GitHub, Google Drive, LinkedIn, Discord…”.</li><li>A IA acessa os dados permitidos, respeitando as permissões de privacidade, e exibe um painel integrado.</li><li>Um resumo técnico do repositório é exibido, junto com uma síntese das experiências profissionais e links para documentos relevantes.</li><li>A plataforma sugere insights para destacar na apresentação, com base nas palavras-chave da vaga informada.</li><li>Gabriel exporta tudo em um único documento e compartilha via Discord com um clique.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Avaliação</strong></td>
+<td style="text-align: left;"><ul><li>Gabriel considera a integração extremamente eficiente, pois economizou tempo ao reunir dados dispersos automaticamente.</li><li>Fica satisfeito com a forma como o DeepSeek compreendeu e cruzou as informações entre plataformas.</li><li>Avalia que conseguiu se preparar de forma estratégica para a entrevista, com mais confiança.</li><li>Decide manter as integrações ativas para utilizar o DeepSeek como centro de produtividade no seu dia a dia profissional.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn03"></a></p>
+<h2 id="cn03-pesquisa-utilizando-integracao-por-voz-no-deepseek">#CN03 - Pesquisa utilizando integração por voz no DeepSeek</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/daviRolvr">Davi Emanuel</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 05</strong> - Cenário 03 - Pesquisa utilizando integração por voz no DeepSeek.</p></font></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Item</strong></th>
+<th style="text-align: left;"><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Titulo</strong></td>
+<td style="text-align: left;">Pesquisa utilizando integração por voz no DeepSeek</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Código</strong></td>
+<td style="text-align: left;">#CN03</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Caso de uso trabalhado</strong></td>
+<td style="text-align: left;"><a href="../casos-de-uso/#uc03">#UC03</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Atores</strong></td>
+<td style="text-align: left;">Camila, 27 anos, mestranda em Psicologia Cognitiva, com bom domínio de tecnologia e rotina intensa de leitura e produção acadêmica. Utiliza o DeepSeek como assistente de pesquisa para agilizar a análise de textos científicos e sínteses bibliográficas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambiente (Contexto)</strong></td>
+<td style="text-align: left;">Camila está caminhando de um prédio para outro no campus da universidade, usando fones de ouvido com microfone e carregando o celular em uma das mãos. Como o tempo é curto entre uma atividade e outra, ela decide usar o DeepSeek via comando de voz para não precisar parar e digitar.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Objetivos</strong></td>
+<td style="text-align: left;"><ul><li>Consultar rapidamente o DeepSeek sem precisar usar as mãos ou digitar textos longos.</li><li>Obter uma explicação resumida sobre o conceito de “memória episódica” com exemplos.</li><li>Agilizar sua pesquisa enquanto se desloca, otimizando seu tempo.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Planejamento</strong></td>
+<td style="text-align: left;">Camila ativa o recurso de entrada por voz no aplicativo do DeepSeek, ciente de que a funcionalidade converte fala em texto, realiza a busca e responde por texto e/ou voz. Ela quer testar se consegue interagir naturalmente com o sistema mesmo em movimento.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ações</strong></td>
+<td style="text-align: left;"><ol><li>Abre o aplicativo do DeepSeek no celular.</li><li>Ativa o modo “Pesquisa por Voz”.</li><li>Diz: “DeepSeek, me explica de forma resumida o que é memória episódica e me dá dois exemplos.”</li><li>Aguarda o reconhecimento da fala e a geração da resposta.</li><li>Ouve a resposta sintetizada por voz e também lê o conteúdo em texto na tela.</li><li>Salva a resposta nos favoritos para revisar depois.</li></ol></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Eventos</strong></td>
+<td style="text-align: left;"><ul><li>O DeepSeek exibe a mensagem: “Ouvindo...”, seguida de “Interpretando sua fala...”.</li><li>A fala é convertida em texto e exibida para confirmação.</li><li>A IA realiza a análise e responde tanto em texto quanto em voz sintetizada.</li><li>Sugestões adicionais aparecem na tela: “Quer saber mais sobre memória semântica?”, “Deseja salvar esta resposta?”</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Avaliação</strong></td>
+<td style="text-align: left;"><ul><li>Camila considera que a experiência por voz foi fluida e natural, sem a necessidade de parar sua locomoção.</li><li>Destaca a praticidade do sistema reconhecer sua voz em ambiente externo com ruído moderado.</li><li>Avalia que o tempo de resposta foi satisfatório e a resposta adequada ao contexto acadêmico.</li><li>Decide usar a funcionalidade com frequência, principalmente em momentos em que não pode digitar.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="Validacao07_12"></a></p>
+<div style="max-width: 800px; margin: auto; font-family: Arial, sans-serif;">
+  <h4> Validação dos Cenários  (#CN02 - #CN03) </h4>
+<iframe 
+  width="100%" 
+  height="400" 
+  src="https://www.youtube.com/embed/GdcRBtMBG7s"
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" 
+  allowfullscreen>
+</iframe>
+
+  <a href="https://youtu.be/GdcRBtMBG7s" target="_blank" rel="noopener noreferrer">
+  ▶ Assista à validação também no YouTube
+</a>
+
+  <div style="margin-top: 16px; line-height: 1.6;">
+    <p><strong>Local:</strong> Sest Senat</p>
+    <p><strong>Data e Hora:</strong> 26/06/2025 - (15:30 - 16:00) </p>
+    <p><strong>Usuário entrevistado:</strong> Luiz(Estudante de Análise de desenvolvimento de Sistemas) e Anthony (estudante direito)</p>
+    <p><strong>Responsável pela execução:</strong> Davi Emanuel (Grupo 2 – Requisitos de Software)</p>
+  </div>
+</div>
+
+<p><a id="cn04"></a></p>
+<h2 id="cn04-personalizacao-da-experiencia-via-selecao-de-modelos-de-ia">#CN04 - Personalização da experiência via seleção de modelos de IA</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/fabinsz">Fabio</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 06</strong> - Cenário 04 - Personalização da experiência via seleção de modelos de IA.</p></font></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Item</strong></th>
+<th style="text-align: left;"><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Titulo</strong></td>
+<td style="text-align: left;">Personalização da experiência via seleção de modelos de IA</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Código</strong></td>
+<td style="text-align: left;">#CN04</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Caso de uso trabalhado</strong></td>
+<td style="text-align: left;"><a href="../casos-de-uso/#uc04">#UC04</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Atores</strong></td>
+<td style="text-align: left;">Júlia, 21 anos, estudante de Engenharia de Software, utiliza o DeepSeek para estudar, revisar conteúdos técnicos e desenvolver projetos de pesquisa em aprendizado de máquina. Gosta de testar diferentes modelos de IA para comparar estilo de resposta, profundidade analítica e rapidez.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambiente (Contexto)</strong></td>
+<td style="text-align: left;">Júlia está no laboratório de informática da universidade, usando seu notebook com internet estável. Está preparando um experimento para comparar como diferentes modelos de IA respondem a problemas complexos de lógica e quer organizar isso como parte de seu TCC.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Objetivos</strong></td>
+<td style="text-align: left;"><ul><li>Alternar entre diferentes versões de IA (como R1, R2, etc.) para análise comparativa.</li><li>Avaliar a profundidade, clareza e estilo das respostas fornecidas por cada modelo.</li><li>Selecionar o modelo mais adequado para cada tipo de tarefa (resumos, resolução de problemas, revisão de código, etc.).</li><li>Documentar as respostas geradas por diferentes modelos para uso futuro.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Planejamento</strong></td>
+<td style="text-align: left;">Júlia decide utilizar o recurso de troca de modelo disponível no DeepSeek para realizar sua comparação. Ela pretende submeter a mesma pergunta a cada modelo e observar as diferenças nas respostas, registrando os resultados em um documento colaborativo com sua orientadora.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ações</strong></td>
+<td style="text-align: left;"><ol><li>Acessa o DeepSeek e navega até o seletor de modelo no topo da interface.</li><li>Visualiza a lista com modelos disponíveis: R1, R2, e R3.</li><li>Seleciona o modelo R1 e envia uma pergunta de lógica avançada.</li><li>Analisa a resposta da IA e copia para seu documento de análise.</li><li>Repete o processo com os modelos R2 e R3.</li><li>Compara as três respostas lado a lado, observando critérios como coerência, profundidade e criatividade.</li><li>Escolhe o modelo mais eficaz para continuar utilizando em suas interações acadêmicas.</li></ol></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Eventos</strong></td>
+<td style="text-align: left;"><ul><li>DeepSeek exibe “Modelo atualizado com sucesso: R2”.</li><li>A IA responde com estilos diferentes a cada modelo, permitindo variações claras de análise.</li><li>Júlia percebe que o modelo R2 oferece mais explicações intermediárias, enquanto o R1 é mais direto e o R3 tende a ser mais técnico.</li><li>O sistema salva automaticamente o modelo selecionado para futuras sessões.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Avaliação</strong></td>
+<td style="text-align: left;"><ul><li>Júlia se sente no controle de sua experiência de uso com a IA.</li><li>Considera o recurso fundamental para tarefas acadêmicas que exigem diferentes abordagens cognitivas.</li><li>Relata que o modelo R2 se encaixa melhor em situações de estudo aprofundado, enquanto o R1 é mais útil para resumos rápidos.</li><li>Reforça a intenção de continuar utilizando o DeepSeek como ferramenta de apoio no seu TCC.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn05"></a></p>
+<h2 id="cn05-acessar-configuracoes-para-alterar-o-tema-do-sistema">#CN05 - Acessar configurações para alterar o tema do Sistema</h2>
+<p><strong>Autor</strong>:  <a href="https://github.com/fabinsz">Fabio</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 07</strong> - Cenário 05 - Acessar configurações para alterar o tema do Sistema.</p></font></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Item</strong></th>
+<th style="text-align: left;"><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Titulo</strong></td>
+<td style="text-align: left;">Acessar configurações para alterar o tema do Sistema</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Código</strong></td>
+<td style="text-align: left;">#CN05</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Caso de uso trabalhado</strong></td>
+<td style="text-align: left;"><a href="../casos-de-uso/#uc05">#UC05</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Atores</strong></td>
+<td style="text-align: left;">Lucas, 29 anos, engenheiro de dados, mestre em Ciência da Computação. Usuário frequente do DeepSeek, utiliza a ferramenta diariamente para processar documentos técnicos, interagir com repositórios de código e extrair insights com ajuda da IA. É altamente proficiente em tecnologia e aprecia ambientes de trabalho visualmente confortáveis e personalizados.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambiente (Contexto)</strong></td>
+<td style="text-align: left;">Lucas está trabalhando em um coworking, em um ambiente com iluminação forte. Após algumas horas usando o DeepSeek no modo claro, começa a sentir desconforto visual. Decide, então, mudar o tema da interface para o modo escuro para aliviar a fadiga visual.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Objetivos</strong></td>
+<td style="text-align: left;"><ul><li>Alterar o tema do sistema para o modo escuro.</li><li>Verificar se a alteração é aplicada de forma consistente em todas as seções do sistema.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Planejamento</strong></td>
+<td style="text-align: left;">Por ser um usuário experiente, Lucas assume que a opção de personalização visual está nas configurações gerais. Ele espera conseguir mudar o tema com poucos cliques e sem precisar reiniciar a aplicação ou abrir tutoriais.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ações</strong></td>
+<td style="text-align: left;"><ol><li>Clica no ícone de perfil.</li><li>Seleciona "Configurações" no menu suspenso.</li><li>Encontra a opção “Tema/Aparência”.</li><li>Altera de “Claro” para “Escuro (Dark Mode)”.</li><li>Observa a transição da interface e valida se todos os elementos visuais se adaptaram corretamente.</li><li>Fecha o menu de configurações e retoma suas atividades no novo tema.</li></ol></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Eventos</strong></td>
+<td style="text-align: left;"><ul><li>O modo escuro se aplica em toda a interface, incluindo ao editor de textos e à área de visualização de documentos.</li></ul></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Avaliação</strong></td>
+<td style="text-align: left;"><ul><li>Lucas se sente mais confortável visualmente e satisfeito com a personalização oferecida.</li><li>Considera a experiência rápida e intuitiva, algo essencial para não interromper seu fluxo de trabalho.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn06"></a></p>
+<h2 id="cn06-upload-de-documento">#CN06 - Upload de Documento</h2>
+<p><strong>Autor</strong>:  <a href="https://github.com/gaubiela">Gabriela</a> </p>
+<p><font><p style="text-align: center"><strong>Tabela 08</strong> - Cenário 06 - Upload de Documento.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Upload de Documento</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN06</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc06">#UC06</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Júlia, 27 anos, pesquisadora em Ciência da Computação, formação superior, alta proficiência tecnológica, usa o DeepSeek diariamente para processamento avançado de documentos.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Em seu home office, com conexão estável de fibra óptica e deadline apertado para submeter um artigo, Júlia recebe um PDF que precisa converter em texto editável e interpretar conteúdo de forma rápida.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Extrair todo o texto.</li><li>Garantir que conteúdo e insights sejam consistentes e preservados.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Júlia decide usar o fluxo de upload do DeepSeek em vez de ferramentas manuais, pois estima maior agilidade e menor chance de erro.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Abre o DeepSeek e seleciona “Upload de Documento”.</li><li>Escolhe o arquivo PDF do artigo.</li><li>Observa barra de progresso até 100 %.</li><li>Revisita arquivo para verificar consistência do conteúdo e informações fornecidas através do deepseek.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Após o upload, um spinner que representa o carregamento é apresentado, bem como mensagens que dizem em que etapa do processamento o deepseek está.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Júlia percorre o texto extraído, conferindo símbolos e formatação; para cada inconsistência.</li><li>Compara mentalmente o conteúdo gerado com o PDF original, e valida se todos os insights obtidos durante a conversa foram consistentes.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn07"></a></p>
+<h2 id="cn07-consulta-atualizada-via-search-na-web">#CN07 - Consulta Atualizada via Search na Web</h2>
+<p><strong>Autor</strong>:  <a href="https://github.com/gaubiela">Gabriela</a> </p>
+<p><font><p style="text-align: center"><strong>Tabela 09</strong> - Cenário 07 - Consulta Atualizada via Search na Web.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Consulta Atualizada via Search na Web</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN07</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc07">#UC07</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Pedro, 31 anos, engenheiro de software em startup, formação em TI, utiliza DeepSeek várias vezes ao dia para se manter atualizado sobre tecnologias emergentes.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Em seu escritório, precisa saber imediatamente qual é a versão mais recente do Node.js em 10 de maio de 2025 para configurar o ambiente de build do time.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Obter a versão mais recente do Node.js no dia atual disponibilizada no site oficial.</li><li>Copiar a informação para documentá-la no repositório interno de conhecimento.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Pedro pretende usar a aba “Search” do DeepSeek para fazer uma busca na web, evitando acessar múltiplas abas no navegador. Caso o resultado inicial não cite a data exata, ele vai refinar a pesquisa em busca da versão mais atual no dia atual.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Ativar a opção <strong>Search</strong> no DeepSeek.</li><li>Digita “Qual é a versão mais recente do Node.js em 10 de maio de 2025?” e pressiona Enter.</li><li>Aguarda &lt; 2 s pelo resultado, que inclui número da versão e data de lançamento.</li><li>Clica em “Copy” ao lado do trecho “Node.js v20.7.0 – lançado em 08/05/2025”.</li><li>Cola a informação no README do repositório.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Se a resposta demorar &gt; 3 s, surge aviso de erro com opção de recarregamento.</li><li>Cada clique em “Copy” exibe brevemente a mensagem “Copiado!” no centro superior da aba.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Pedro verifica se o número da versão e a data estão corretos comparando com o site nodejs.org.</li><li>Confirma que o tempo total de busca foi inferior a 3 s, atendendo ao seu critério de agilidade.</li><li>Se algum dado estiver divergente, refina a pesquisa para “Node.js versão estável maio 2025” e repete o fluxo.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn08"></a></p>
+<h2 id="cn08-iteracao-de-resposta-com-opcoes-disponiveis-para-resposta-like-dislike-regenerate-copy">#CN08 - Iteração de Resposta com Opções Disponíveis Para Resposta (like, dislike, regenerate, copy)</h2>
+<p><strong>Autor</strong>:  <a href="https://github.com/gaubiela">Gabriela</a> </p>
+<p><font><p style="text-align: center"><strong>Tabela 10</strong> - Cenário 08 - Iteração de Resposta com Opções Disponíveis Para Resposta (like, dislike, regenerate, copy).</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Iteração de Resposta com Opções Disponíveis Para Resposta (like, dislike, regenerate, copy)</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN08</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc08">#UC08</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Mariana, 25 anos, aluna de pós em Bioinformática, alta proficiência, usa o app no celular enquanto toma café entre aulas para refinar textos.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Num café da universidade, conexão móvel instável, ela quer melhorar o parágrafo sobre “Identificação de variantes genéticas associadas a doenças complexas” feito por ela.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Obter um parágrafo claro e conciso sobre o conteúdo.</li><li>Copiar o texto final para seu documento de anotações.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Decide iterar usando “Dislike + Regenerate” até que o resultado atenda ao estilo desejado, marcando “Like” na versão final.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Lê o primeiro parágrafo gerado.</li><li>Se insatisfeita, clica em “Dislike” e fornece feedback sobre o descontentamento.</li><li>Toca em “Regenerate” e aguarda nova versão (~ 1 s).</li><li>Repete “Dislike + Regenerate” uma vez mais se necessário.</li><li>Na versão satisfatória, clica em “Like” e depois em “Copy”.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Caso a regeneração demore &gt; 3 s, surge botão “Cancelar” para reiniciar o processo.</li><li>Feedback “Like/Dislike” envia dados sobre o conteúdo fornecido para o DeepSeek.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td>Mariana compara mentalmente cada iteração com seu padrão de clareza; quando atingir fluxo e precisão, encerra as regenerações.</td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn09"></a></p>
+<h2 id="cn09-utilizacao-da-ferramenta-pensamento-profundo-para-resolver-um-problema-dificil-de-matematica">#CN09 - Utilização da Ferramenta Pensamento Profundo para Resolver um Problema Difícil de Matemática</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/luizfaria1989">Luiz</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 11</strong> - Cenário 09 - Utilização da Ferramenta Pensamento Profundo para Resolver um Problema Difícil de Matemática.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Utilização da Ferramenta Pensamento Profundo para Resolver um Problema Difícil de Matemática</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN09</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc09">#UC09</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Gauss, estudante universitário de engenharia, no primeiro semestre.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Gauss está no quarto de sua casa fazendo exercícios de uma lista para a sua prova de cálculo 1 da próxima semana. Ao tentar resolver um dos exercícios, ele fica com dúvidas sobre como resolver um cálculo complexo de uma integral.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Encontrar a explicação de como se resolve um exercício difícil de matemática.</li><li>Anotar a resolução do exercício em seu caderno junto com outras resoluções da lista.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Decide utilizar o DeepSeek com a função de <strong>Pensamento Profundo</strong> para tentar encontrar a solução do exercício que está com dúvidas.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Digita a equação do problema no chat e pede a resolução.</li><li>Ativa a opção "Pensamento Profundo (R1)" acima do teclado.</li><li>Lê a resolução do exercício difícil.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Aparece uma mensagem de carregamento escrita "Pensando...".</li><li>No chat aparecem o raciocínio da IA linha por linha.</li><li>Aparece a opção de ocultar os "pensamentos" da IA para exibir apenas a resposta final.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td>Gauss compara a resolução do exercício com as suas de seu caderno para garantir que o modelo do DeepSeek utilizou os mesmos conceitos aprendidos em cálculo 1.</td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn10"></a></p>
+<h2 id="cn10-opcao-de-interromper-resposta-em-andamento">#CN10 - Opção de Interromper Resposta em Andamento</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/luizfaria1989">Luiz</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 12</strong> - Cenário 10 - Opção de Interromper Resposta em Andamento.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Opção de Interromper Resposta em Andamento</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN10</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc10">#UC10</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>João, desenvolvedor front-end com grande familiaridade com o uso do chat de IAs para retirar dúvidas de código.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>João está no escritório de sua casa, trabalhando no desenvolvimento de um site de vendas. Durante o desenvolvimento, ele percebe que está com dúvidas sobre como utilizar o framework React para componentizar os itens do site para que possam ser reaproveitados no projeto.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Entender as principais funcionalidades do framework React.</li><li>Utilizar a função "Interromper mensagem em andamento" para evitar perda de tempo com respostas incorretas.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>João decide utilizar o app DeepSeek para pedir explicações de como pode utilizar o React em seu projeto de front-end.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Pergunta para o DeepSeek quais são as principais funcionalidades do React.</li><li>Começa a ler a resposta da IA sobre o framework.</li><li>João percebe que a resposta que está sendo escrita pela IA está incorreta.</li><li>João clica em "Interromper mensagem em andamento".</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>O início da mensagem aparece no chat de João com o DeepSeek.</li><li>A mensagem é interrompida.</li><li>Aparece o texto "Mensagem interrompida pelo usuário" logo abaixo da mensagem interrompida.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td>João percebe que a mensagem interrompida estava explicando sobre outra tecnologia, assim, o seu cancelamento foi útil, pois poupou tempo que gastaria lendo um texto que não se aplicava para seu projeto.</td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn11"></a></p>
+<h2 id="cn11-visualizacao-em-tempo-real-do-status-do-servidor">#CN11 - Visualização em Tempo Real do Status do Servidor</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/luizfaria1989">Luiz</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 13</strong> - Cenário 11 - Visualização em Tempo Real do Status do Servidor.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Visualização em Tempo Real do Status do Servidor</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN11</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc11">#UC11</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Clarice, estudante de engenharia da computação do sétimo semestre, está estagiando em uma empresa trabalhando no setor de banco de dados.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Clarice está no escritório de sua empresa em frente o computador, está cercada de notas de aula sobre normalização de bancos de dados. Ela percebe ao analisar o modelo relacional, que uma das tabelas parece estar ferindo a terceira forma normal. Então decide tirar dúvidas com o DeepSeek para se assegurar que a tabela está realmente incorreta.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Retirar dúvidas sobre normalização de banco de dados relacionais</li><li>Utilizar a função de visualização em tempo real do status do servidor para garantir que a IA está disponível para conversa.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Clarice olha mais uma vez as suas notas de aula, procura a definição de terceira forma normal. Decide criar um chat com o DeepSeek para tirar dúvidas se as suas anotações estão certas e explicar a situação que encontrou no banco de dados de sua empresa.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Abre o app DeepSeek em um novo chat.</li><li>Lê uma mensagem no topo do chat dizendo "Servidor em manutenção. Chat Indisponível no momento".</li><li>Fecha o app.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Um novo chat é criado ao abrir o app.</li><li>A mensagem de servidor em manutenção aparece no chat de Clarice.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td>Clarice lê a mensagem dizendo que o servidor está em manutenção, fecha o aplicativo e decide procurar respostas em outra IA.</td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn12"></a></p>
+<h2 id="cn12-utilizacao-do-tutorial-pratico">#CN12 - Utilização do tutorial prático</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/anabborges">Ana Clara</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 14</strong> - Cenário 12 - Utilização do tutorial práticos.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Utilização do tutorial prático</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN12</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc12">#UC12</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Joana, 22 anos, estagiária de design de produto em uma startup de tecnologia voltada para educação. Está fazendo curso superior em Design e possui proficiência intermediária em ferramentas digitais. Está começando a utilizar o DeepSeek para criar fluxos para um projeto de chat de IA da empresa e busca entender a lógica e os recursos da plataforma antes de começar o seu projeto.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Sentada no escritório, com conexão Wi-Fi estável e pouco tempo disponível, Joana acessa o DeepSeek pela primeira vez e é direcionada ao painel principal. Quer entender rapidamente como a plataforma funciona para não perder tempo em testes manuais.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Aprender o básico da plataforma de forma guiada.</li><li>Entender como iniciar um chat, dar comandos e revisar respostas.</li><li>Ter uma maior da interação do usuário com chats de IA.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Joana opta por seguir o tutorial oferecido na tela inicial ao invés de explorar por conta própria. Acredita que o passo a passo vai economizar tempo e evitar erros comuns de iniciantes.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Acessa o DeepSeek e clica em “Ver Tutorial”.</li><li>Lê a introdução sobre o propósito da ferramenta.</li><li>Passa por seções como: “Como iniciar um chat”, “Como dar comandos claros” e “Regenerar respostas”.</li><li>Interage com exemplos demonstrativos e simulações práticas.</li><li>Finaliza o tutorial clicando em “Concluir” e é redirecionada ao painel principal.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Durante o tutorial, o sistema apresenta dicas visuais e animações que destacam elementos da interface.</li><li>Um marcador de progresso exibe a etapa atual e quanto falta para terminar.</li><li>Ao concluir, uma notificação confirma o término e sugere iniciar o primeiro chat real.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Joana sente-se segura para começar a usar a ferramenta de forma prática.</li><li>Considera o conteúdo claro e bem dividido em etapas curtas.</li><li>Acredita que o tutorial economizou tempo e reduziu a curva de aprendizado.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn13"></a></p>
+<h2 id="cn13-limpeza-do-historico-de-conversas">#CN13 - Limpeza do histórico de conversas</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/anabborges">Ana Clara</a></p>
+<p><font><p style="text-align: center"><strong>Tabela 15</strong> - Cenário 13 - Limpeza do histórico de conversas.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Limpeza do histórico de conversas</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN13</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#uc13">#UC13</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Henrique, 31 anos, gerente de inovação em uma empresa de tecnologia, com formação em Engenharia de Software. Usa o DeepSeek diariamente para brainstorms técnicos, geração de documentação e simulação de conversas com IA. Valoriza organização e privacidade nos dados utilizados.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Durante uma revisão semanal de atividades em seu escritório, com conexão estável, Henrique percebe que acumulou muitas conversas antigas no DeepSeek. Para manter o ambiente limpo e evitar confusão futura, decide apagar todo o histórico de conversas.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Apagar o histórico completo de conversas antigas.</li><li>Garantir que nenhum dado sensível fique armazenado.</li><li>Organizar o ambiente na plataforma.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Henrique opta por usar a função de “Limpar Histórico” oferecida pela plataforma. Sabe que o sistema exige confirmação, o que evita exclusões acidentais.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Acessa o DeepSeek pela interface web.</li><li>Navega até a aba de histórico de conversas.</li><li>Clica em “Limpar Histórico”.</li><li>O sistema exibe uma janela de confirmação: “Tem certeza que deseja apagar todas as conversas?”</li><li>Henrique clica em “Sim”.</li><li>As conversas são permanentemente removidas.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>Uma notificação é exibida: “Histórico apagado com sucesso.”</li><li>O histórico agora aparece vazio e a tela inicial é atualizada.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Henrique valida que todas as conversas antigas foram de fato apagadas.</li><li>Henrique considera o fluxo claro e a confirmação foi essencial para evitar exclusões acidentais.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<p><a id="cn14"></a></p>
+<h2 id="cn14-resumo-de-videos-do-youtube">#CN14 - Resumo de Vídeos do YouTube</h2>
+<p><strong>Autor:</strong> <a href="https://github.com/MVConsorte">Mateus</a>  </p>
+<p><font><p style="text-align: center"><strong>Tabela 16</strong> - Cenário 14 - Resumo de Vídeos do YouTube.</p></font></p>
+<table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Descrição</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Titulo</strong></td>
+<td>Resumo de Vídeos do YouTube</td>
+</tr>
+<tr>
+<td><strong>Código</strong></td>
+<td>#CN14</td>
+</tr>
+<tr>
+<td><strong>Caso de uso trabalhado</strong></td>
+<td><a href="../casos-de-uso/#cn14">#UC14</a></td>
+</tr>
+<tr>
+<td><strong>Atores</strong></td>
+<td>Toni, 30 anos, profissional de tecnologia, usuário frequente do DeepSeek, interessado em ferramentas de automação para consumo otimizado de conteúdo.</td>
+</tr>
+<tr>
+<td><strong>Ambiente (Contexto)</strong></td>
+<td>Toni está no escritório, utilizando seu <strong>smartphone com o aplicativo DeepSeek</strong>. Durante uma pausa no trabalho, deseja consumir rapidamente o conteúdo de um vídeo do YouTube sem precisar assisti-lo inteiro. Ele está conectado à internet por Wi-Fi e quer um resumo do vídeo para decidir se vale a pena assisti-lo na íntegra.</td>
+</tr>
+<tr>
+<td><strong>Objetivos</strong></td>
+<td><ul><li>Gerar um <strong>resumo</strong> de um vídeo do YouTube.</li><li>Consumir rapidamente as informações mais relevantes do vídeo sem precisar assisti-lo por completo.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Planejamento</strong></td>
+<td>Toni decide utilizar o DeepSeek para <strong>importar um link do YouTube</strong> e gerar um resumo automático. Ele entende que, com essa funcionalidade, poderá obter insights rápidos do conteúdo antes de dedicar tempo ao vídeo completo.</td>
+</tr>
+<tr>
+<td><strong>Ações</strong></td>
+<td><ol><li>Toni abre o <strong>DeepSeek</strong> e acessa o chat.</li><li>Insere um <strong>link de vídeo do YouTube</strong> no campo de texto.</li><li>Identifica o <strong>botão "Resumir"</strong> abaixo da barra de texto e clica nele.</li><li>O sistema verifica a validade do link e se o vídeo está acessível.</li><li>O sistema processa o vídeo e obtém informações como <strong>título, descrição e transcrição</strong> (caso disponível).</li><li>O sistema aplica <strong>técnicas de processamento de áudio</strong> para separar <strong>voz, música e ruídos de fundo</strong>.</li><li>A IA analisa padrões do discurso utilizando <strong>processamento de linguagem natural (NLP)</strong> para detectar os principais temas do vídeo.</li><li>O sistema gera um <strong>resumo estruturado</strong> do vídeo e exibe o resultado no chat para Toni.</li></ol></td>
+</tr>
+<tr>
+<td><strong>Eventos</strong></td>
+<td><ul><li>O usuário vê um indicador de carregamento enquanto o DeepSeek está analisando o conteúdo do vídeo e processando o áudio e o texto do mesmo.</li><li>Após a conclusão, o resumo gerado aparece no chat, permitindo Toni decidir se deseja assistir ao vídeo completo.</li></ul></td>
+</tr>
+<tr>
+<td><strong>Avaliação</strong></td>
+<td><ul><li>Toni lê o resumo e compara com a expectativa de informação desejada.</li><li>Se o resumo for satisfatório, <strong>economiza tempo</strong>, evitando a necessidade de assistir ao vídeo inteiro.</li><li>Caso identifique informações relevantes, pode optar por <strong>assistir ao vídeo completo</strong> para aprofundar o conhecimento sobre o tema.</li></ul></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="referencia-bibliografica">Referência Bibliográfica</h2>
+<blockquote>
+<p><a id="REF1" href="#anchor_1">1.</a> Barbosa, S. D. J.; Silva, B. S. da; Silveira, M. S.; Gasparini, I.; Darin, T.; Barbosa, G. D. J. (2021) Interação Humano-Computador e Experiência do usuário, p. 172 . <a href="../../images/cenarios/definicao-cenario.png"><code>Foto da referência</code></a></p>
+<p><a id="REF2" href="#anchor_2">2.</a> Barbosa, S. D. J.; Silva, B. S. da; Silveira, M. S.; Gasparini, I.; Darin, T.; Barbosa, G. D. J. (2021) Interação Humano-Computador e Experiência do usuário, p. 172 . <a href="../../images/cenarios/uso-dos-cenarios.png"><code>Foto da referência</code></a></p>
+<p><a id="REF3" href="#anchor_3">3.</a> Barbosa, S. D. J.; Silva, B. S. da; Silveira, M. S.; Gasparini, I.; Darin, T.; Barbosa, G. D. J. (2021) Interação Humano-Computador e Experiência do usuário, p. 172 . <a href="../../images/cenarios/itens-cenarios.png"><code>Foto da referência</code></a></p>
+<p>4.DEEPSEEK AI. DeepSeek V3. Disponível em: https://github.com/deepseek-ai/DeepSeek-V  </p>
+</blockquote>
+<hr />
+<h2 id="historico-de-versoes">Histórico de versões</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Data</th>
+<th style="text-align: center;">Versão</th>
+<th style="text-align: left;">Descrição</th>
+<th style="text-align: center;">Autor</th>
+<th style="text-align: center;">Revisor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">09/05/2025</td>
+<td style="text-align: center;">1.0</td>
+<td style="text-align: left;">(#CO1) Adição de introduçaõ e metodologia.</td>
+<td style="text-align: center;"><a href="https://github.com/anajoyceamorim">@Ana Joyce</a></td>
+<td style="text-align: center;"><a href="https://github.com/gaubiela">@Gabriela</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">10/05/2025</td>
+<td style="text-align: center;">1.1</td>
+<td style="text-align: left;">(#CO1) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/gaubiela">@Gabriela</a></td>
+<td style="text-align: center;"><a href="https://github.com/anajoyceamorim">@Ana Joyce</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">10/05/2025</td>
+<td style="text-align: center;">1.2</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/daviRolvr">@Davi Emanuel</a></td>
+<td style="text-align: center;"><a href="https://github.com/anajoyceamorim">@Ana Joyce</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">11/05/2025</td>
+<td style="text-align: center;">1.3</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/anajoyceamorim">@Ana Joyce</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">14/05/2025</td>
+<td style="text-align: center;">1.4</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/fabinsz">@Fabio</a></td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">16/05/2025</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/fabinsz">@Davi Emanuel</a></td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">16/05/2025</td>
+<td style="text-align: center;">1.6</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/daviRolvr">@Davi Emanuel</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">17/05/2025</td>
+<td style="text-align: center;">1.7</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/fabinsz">@fabio</a></td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">17/05/2025</td>
+<td style="text-align: center;">1.8</td>
+<td style="text-align: left;">(#CO4) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/anajoyceamorim">@Ana Joyce</a></td>
+<td style="text-align: center;"><a href="https://github.com/gaubiela">@gaubiela</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">18/05/2025</td>
+<td style="text-align: center;">1.9</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Borges</a></td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">18/05/2025</td>
+<td style="text-align: center;">1.10</td>
+<td style="text-align: left;">(#CO2) Incrementa parte da documentação sobre cenários e corrige indexação dos cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/MVConsorte">@Mateus</a></td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">05/06/2025</td>
+<td style="text-align: center;">2.0</td>
+<td style="text-align: left;">(#CO2) Adição dos ids para os cenários desenvolvidos.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/fabinsz"><code>@Fabio</code></a></td>
+</tr>
+<tr>
+<td style="text-align: center;">06/06/2025</td>
+<td style="text-align: center;">2.1</td>
+<td style="text-align: left;">(#C02) Adição da tabela de contribuições e dos hiberlinks para os cenários desenvolvidos.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/fabinsz"><code>@Fabio</code></a></td>
+</tr>
+<tr>
+<td style="text-align: center;">19/06/2025</td>
+<td style="text-align: center;">2.2</td>
+<td style="text-align: left;">(#C02) Modificação dos cenários para tabelas.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Clara</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">19/06/2025</td>
+<td style="text-align: center;">2.3</td>
+<td style="text-align: left;">(#C02) Adiciona fotos das referências dos cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Clara</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">26/06/2025</td>
+<td style="text-align: center;">2.4</td>
+<td style="text-align: left;">(#C02) Adiciona gravação da validação dos cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Clara</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">27/06/2025</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: left;">(#C02) Adiciona o termo de consetimento da gravação da validação dos cenários.</td>
+<td style="text-align: center;"><a href="https://github.com/luizfaria1989">@Luiz</a></td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Clara</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">06/07/2025</td>
+<td style="text-align: center;">2.6</td>
+<td style="text-align: left;">(#C02) Adição das validacao com usuário dos CNs 02-03</td>
+<td style="text-align: center;"><a href="https://github.com/daviRolvr">@Davi </a></td>
+<td style="text-align: center;"><a href="https://github.com/anabborges">@Ana Clara</a></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.f8cc74c7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.c8b220af.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
